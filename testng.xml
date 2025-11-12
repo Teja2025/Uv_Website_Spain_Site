@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>  
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+
+	<!--groups-->
+		<!--run-->
+			<!--include name="Sanity"></include-->
+			<!--include name="DataDriven"></include-->             
+		    <!--include name="Master"></include-->
+			<!-- <exclude name="Sanity"></exclude>-->
+		<!--/run-->
+	    <!--/groups-->
+	
+	<!--listeners-->
+		<!--listener class-name="ExtendsReport.ExtendsReports"/-->
+	<!--/listeners-->
+	
+  <test thread-count="5" name="Test">
+	
+	<parameter name="os" value="Windows"/>
+	<parameter name="browser" value="chrome"/>   
+	
+    <classes>
+		
+      <!--class name="Ireland_TestCases.Ireland_Aboutpage_Test"/-->
+      <!--class name="Ireland_TestCases.Ireland_Contact_Test"/-->
+      <!--class name="Ireland_TestCases.Ireland_DeliveryDetailsPage_Test"/-->
+      <!--class name="Ireland_TestCases.Ireland_Enquirypage_Test"/-->
+      <!--class name="Ireland_TestCases.Ireland_F77page_Test"/-->
+      <!--class name="Ireland_TestCases.Ireland_F99Enquiry_Test"/-->
+      <!--class name="Ireland_TestCases.Ireland_FaqPage_Test"/-->
+      <!--class name="Ireland_TestCases.Ireland_Footer_Test"/-->
+      <!--class name="Ireland_TestCases.Ireland_Header_Test"/-->
+      <!--class name="Ireland_TestCases.Ireland_Homepage_Test"/-->
+      <!--class name="Ireland_TestCases.Ireland_LocationPage_Test"/-->
+      <!--class name="Ireland_TestCases.Ireland_Presspage_Test"/-->
+      <!--class name="Ireland_TestCases.IIreland_SigninPage_Test"/-->
+      <!--class name="Ireland_TestCases.Ireland_Smarttech_Test"/-->
+      <!--class name="Ireland_TestCases.Ireland_Testride_Test"/-->
+      <!--class name="Ireland_TestCases.Ireland_UvRacingpage_Test"/-->
+       
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
+ <!-- optional browser -->
+
